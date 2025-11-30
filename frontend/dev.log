@@ -1,0 +1,23 @@
+
+> frontend@0.1.0 dev
+> next dev
+
+   ▲ Next.js 16.0.6 (Turbopack)
+   - Local:         http://localhost:3000
+   - Network:       http://192.168.1.9:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 425ms
+ HEAD / 307 in 1341ms (compile: 1280ms, render: 61ms)
+ GET / 307 in 68ms (compile: 6ms, render: 61ms)
+ GET / 307 in 27ms (compile: 2ms, render: 24ms)
+ GET /dashboard 200 in 343ms (compile: 292ms, render: 51ms)
+ GET /dashboard 200 in 31ms (compile: 1609µs, render: 30ms)
+ GET /login 200 in 205ms (compile: 185ms, render: 20ms)
+ GET /login 200 in 13ms (compile: 1708µs, render: 11ms)
+ ✓ Compiled in 39ms
+ GET /register 200 in 178ms (compile: 168ms, render: 10ms)
+ GET /login 200 in 84ms (compile: 70ms, render: 13ms)
+ ✓ Compiled in 30ms
+ GET /dashboard 200 in 67ms (compile: 48ms, render: 19ms)

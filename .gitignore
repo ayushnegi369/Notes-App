@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+.env
+.env.local
+.npm-cache
+dist
+.next
+out
+build
+coverage
+.vscode
+.idea
